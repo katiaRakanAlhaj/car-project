@@ -1,0 +1,117 @@
+.react-datepicker__header {
+    background-color: white;
+    border: 0;
+    padding: 10px 0;
+}
+
+.react-datepicker__day-name {
+    color: #3C3C4399;
+    font-weight: 500;
+    size: 0.7rem;
+    margin-top: 1rem;
+    font-family: Poppins;
+}
+
+h2.react-datepicker__current-month {
+    text-align: left;
+    size: 1.2rem;
+    font-weight: bold;
+    font-family: Poppins;
+    /* Aligns text to the left */
+}
+
+
+/* Position the header relatively to allow absolute positioning of children */
+
+.react-datepicker__header {
+    position: relative;
+    background-color: white;
+    border: 0;
+    padding: 10px 0;
+}
+
+
+/* Style for the month header */
+
+h2.react-datepicker__current-month {
+    color: black;
+    text-align: left;
+    padding-left: 12px;
+}
+
+.react-datepicker {
+    border: none !important;
+}
+
+.react-datepicker__header {
+    border-bottom: none !important;
+}
+
+
+/* Change the color of both arrows */
+
+.react-datepicker__navigation-icon::before {
+    border-color: #006FD6 !important;
+}
+
+
+/* Optionally, change the color on hover */
+
+.react-datepicker__navigation:hover .react-datepicker__navigation-icon::before {
+    border-color: #006FD6 !important;
+}
+
+
+/* If you want to style the previous and next arrows differently */
+
+.react-datepicker__navigation--previous .react-datepicker__navigation-icon::before {
+    border-color: #006FD6 !important;
+}
+
+.react-datepicker__navigation--next .react-datepicker__navigation-icon::before {
+    border-color: #006FD6 !important;
+}
+
+.react-datepicker {
+    border: none;
+}
+
+.react-datepicker__navigation--previous {
+    left: 270px;
+}
+
+
+/* .react-datepicker__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: none;
+}
+
+.react-datepicker__navigation:focus,
+.react-datepicker__day:focus,
+.react-datepicker__day--keyboard-selected {
+    outline: none;
+    box-shadow: none;
+    blure
+} */
+
+
+/* Container for the navigation buttons */
+
+
+/* Change the color of all days */
+
+.react-datepicker__day {
+    color: black;
+    font-family: Poppins;
+    font-weight: 400;
+    size: 1rem;
+    /* Replace with your desired color */
+}
+
+.red-day {
+    color: #3C3C4399 !important;
+    /* Use !important to override default styles */
+}

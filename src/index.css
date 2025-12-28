@@ -1,0 +1,442 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Repeat for other font weights as needed */
+
+.container {
+    max-width: 88%;
+    /* Prevent any overflow */
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+.containerFooter {
+    width: 80%;
+}
+
+
+/* Hide scrollbar for IE, Edge and Firefox */
+
+
+/* html {
+    -ms-overflow-style: none;
+   
+    scrollbar-width: none;
+    overflow-x: hidden;
+
+} */
+
+@media only screen and (max-width: 400px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 401px) and (max-width: 769px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 770px) and (max-width: 863px) {
+    html {
+        font-size: 8px;
+    }
+}
+
+@media only screen and (min-width: 864px) and (max-width: 910px) {
+    html {
+        font-size: 8.5px;
+    }
+}
+
+@media only screen and (min-width: 910px) and (max-width: 976px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 977px) and (max-width: 993px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 994px) and (max-width: 1023px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1099px) {
+    html {
+        font-size: 10.7px;
+    }
+}
+
+@media only screen and (min-width: 1100px) and (max-width: 1250px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (min-width: 1251px) and (max-width: 1281px) {
+    html {
+        font-size: 12.5px;
+    }
+}
+
+@media only screen and (min-width: 1282px) and (max-width: 1365px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (min-width: 1366px) and (max-width: 1400px) {
+    html {
+        font-size: 13.5px;
+    }
+}
+
+@media only screen and (min-width: 1401px) and (max-width: 1534px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (min-width: 1535px) and (max-width: 1600px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 1601px) and (max-width: 1800px) {
+    html {
+        font-size: 16.5px;
+    }
+}
+
+@media only screen and (min-width: 1801px) and (max-width: 2000px) {
+    html {
+        font-size: 18.7px;
+    }
+}
+
+@media only screen and (min-width: 2001px) and (max-width: 2200px) {
+    html {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (min-width: 2201px) and (max-width: 2500px) {
+    html {
+        font-size: 22px;
+    }
+}
+
+@media only screen and (min-width: 2501px) and (max-width: 2800px) {
+    html {
+        font-size: 26px;
+    }
+}
+
+@media only screen and (min-width: 2801px) and (max-width: 3000px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3001px) and (max-width: 3200px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3201px) and (max-width: 35000px) {
+    html {
+        font-size: 33px;
+    }
+}
+
+@media only screen and (min-width: 3501px) {
+    html {
+        font-size: 45px;
+    }
+}
+
+.numb {
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.1);
+    color: transparent;
+}
+
+.about-us span {
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    /* Create a white border effect */
+}
+
+.about-us span::before {
+    content: attr(data-title);
+    position: absolute;
+    left: -0.3rem;
+    transform-origin: left;
+    color: transparent;
+    /* Keep the before pseudo-element transparent */
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    /* Apply the same shadow to create a border effect */
+}
+
+@supports((text-stroke: 1px white) or (-webkit-text-stroke: 1px white)) {
+    .about-us span::before {
+        color: transparent;
+        -webkit-text-stroke: 1px white;
+        text-shadow: none;
+    }
+}
+
+
+/* Custom CSS for gradient background on hover */
+
+
+/* In your CSS file */
+
+
+/* In your CSS file */
+
+
+/* Font style */
+
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Hide scrollbar for IE and Edge */
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+button {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    /* For Safari support */
+}
+
+.flash-effect {
+    position: relative;
+    overflow: hidden;
+}
+
+.flash-effect img {
+    position: relative;
+    z-index: 0;
+    /* Ensure image is behind */
+}
+/* Ensure image containers have lower z-index than reCAPTCHA */
+.image-container {
+  position: relative;
+  z-index: 1; /* Keep this low */
+}
+
+/* reCAPTCHA container should have higher z-index */
+.grecaptcha-badge {
+  z-index: 9999 !important; /* Important might be needed to override Google's styles */
+}
+
+/* If you have a specific container for reCAPTCHA */
+.recaptcha-container {
+  position: relative;
+  z-index: 1000;
+}
+.flash-effect::before {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 1;
+    /* Ensure it's above the image */
+    display: block;
+    content: "";
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 100%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.flash-effect:hover::before {
+    animation: animate 0.75s forwards;
+}
+
+@keyframes animate {
+    0% {
+        opacity: 1;
+    }
+    40% {
+        opacity: 1;
+    }
+    100% {
+        width: 200%;
+        height: 200%;
+        opacity: 0;
+    }
+}
+
+
+/* In your CSS file */
+
+.map-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.fade-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    background: linear-gradient( to bottom, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 10%, rgba(255, 255, 255, 0) 90%, rgba(255, 255, 255, 1) 100%);
+}
+
+
+/* @media only screen and (max-width: 500px) {
+    html{
+    background-color: black;
+    }
+} */
+
+
+/* Custom scrollbar styles for WebKit browsers */
+
+.scrollable-car-filter::-webkit-scrollbar {
+    width: 12px;
+}
+
+.scrollable-car-filter::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.scrollable-car-filter::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.scrollable-car-filter::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+/* Custom scrollbar styles for Firefox */
+
+.scrollable-car-filter {
+    scrollbar-width: thin;
+    scrollbar-color: #888 #f1f1f1;
+}
+
+.dropdown-menu {
+    z-index: 1000;
+    /* Ensure this is higher than any other overlapping elements */
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #00000000 0%, #002B53 100%);
+    /* Semi-transparent black overlay */
+    opacity: 0;
+    /* Initially hidden */
+    transition: opacity 0.3s ease;
+    /* Smooth transition for overlay */
+    z-index: 2;
+    border-radius: 1rem;
+    /* Position above both images */
+}
+
+.footer-transition {
+    opacity: 0;
+    animation: fadeIn 0.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 4098px) {
+    .CAR {
+        width: 13rem;
+    }
+}
+
+
+/* CSS rules for when the viewport is 33% of the screen width or less */
+
+@media (max-width: 500px) {
+    .about-us span::before {
+        content: none;
+        -webkit-text-stroke: initial;
+    }
+}
+
+.scroll::-webkit-scrollbar {
+    width: 6px;
+    /* Set the width of the scrollbar */
+}
+
+.scroll::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    /* Background of the scrollbar track */
+}
+
+.scroll::-webkit-scrollbar-thumb {
+    background: white;
+    /* Color of the scrollbar thumb */
+    border-radius: 10px;
+    /* Rounded corners for the scrollbar thumb */
+}
+
+.line-clamp-4 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    /* Limit to 3 lines */
+    overflow: hidden;
+    /* Show ellipsis (...) */
+}
+
+.scroll2::-webkit-scrollbar {
+    width: 6px;
+    background: grey;
+    border-radius: 12px;
+    /* Set the width of the scrollbar */
+}
+.line-clamp-9{
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 9;
+    /* Limit to 3 lines */
+    overflow: hidden;
+    /* Show ellipsis (...) */
+}

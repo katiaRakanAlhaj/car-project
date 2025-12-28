@@ -1,0 +1,229 @@
+            .image-container {
+                position: relative;
+                box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.5);
+                border-radius: 1rem;
+                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 60.45%, #002B53 100%);
+            }
+            
+            .back-image {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                transition: transform 0.5s ease;
+                /* Increased duration to 1 second */
+                transform-origin: center;
+                background-color: #3DB73D;
+                border-radius: 1rem;
+                /* This is for visibility; you can remove it if not needed */
+            }
+            
+            .front-image-container {
+                position: relative;
+                z-index: 1;
+                overflow: hidden;
+                border-radius: 1rem;
+                height: 24rem;
+            }
+            
+            .front-image {
+                width: 100%;
+                object-fit: cover;
+                /* background-size: cover; */
+                transition: transform 0.5s ease;
+                height: 100%;
+            }
+            
+            .image-text {
+                position: absolute;
+                bottom: -100%;
+                width: 100%;
+                top: 70%;
+                color: white;
+                padding: 10px;
+                transition: bottom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                z-index: 3;
+                /* Position the text above the overlay */
+            }
+            
+            .city {
+                transition: bottom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .price,
+            .car {
+                font-size: 2rem;
+                transition: opacity 0.5s ease 0.3s;
+                opacity: 0;
+                /* Fade in effect with delay */
+            }
+            
+            .front-image-container:hover .image-text {
+                bottom: 20%;
+                opacity: 1;
+                /* Change opacity to 1 on hover */
+            }
+            
+            .front-image-container:hover .city {
+                bottom: 30%;
+                opacity: 1;
+                /* Change opacity to 1 on hover */
+            }
+            
+            .front-image-container:hover .price,
+            .front-image-container:hover .car {
+                opacity: 1;
+            }
+            
+            @keyframes fadeIn {
+                0% {
+                    opacity: 0;
+                }
+                100% {
+                    opacity: 1;
+                }
+            }
+            /* Increased transition duration for back image rotation */
+            
+            .image-container:hover .back-image {
+                transform: rotate(6deg);
+            }
+            
+            .shadow-text {
+                color: #FFFFFF;
+                /* Text color */
+                font-size: 48px;
+                /* Adjust font size as needed */
+                text-shadow: 1px 1px 2px black, 0 0 25px #006FD6, 0 0 5px #006FD6;
+                /* Left */
+                /* Center the text */
+                /* Add some margin between texts */
+            }
+            
+            .overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(180deg, #00000000 0%, #002B53 100%);
+                /* Semi-transparent black overlay */
+                opacity: 0;
+                /* Initially hidden */
+                transition: opacity 0.3s ease;
+                /* Smooth transition for overlay */
+                z-index: 2;
+                border-radius: 1rem;
+                /* Position above both images */
+            }
+            
+            .image-container:hover .overlay {
+                opacity: 0.5;
+                /* Show overlay on hover */
+            }
+            
+            .city {
+                position: absolute;
+                /* Position it absolutely within the front-image-container */
+                bottom: 5%;
+                /* Center vertically */
+                left: 50%;
+                /* Center horizontally */
+                transform: translate(-50%, -50%);
+                /* Adjust to center */
+                color: white;
+                /* Text color */
+                font-size: 2rem;
+                /* Adjust font size as needed */
+                z-index: 3;
+                /* Ensure it's above other elements */
+            }
+            
+            .box {
+                border: solid 1px #006FD6;
+                position: relative;
+                overflow: hidden;
+                padding: 1rem;
+                cursor: pointer;
+                background-color: white;
+                border-radius: 0.5rem;
+                z-index: 1;
+                /* Remove fixed width and height to allow responsiveness */
+                flex: 1;
+                max-width: 100%;
+                height: 17rem;
+                transition: border-color 0.5s ease;
+                /* Add transition for border color */
+                /* Prevent overflow */
+            }
+            
+            .box::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                transform: scale(0);
+                z-index: -1;
+                background-color: #006FD6;
+                transform: translate(-100%, -100%);
+                transition: transform 0.3s ease-out;
+                border-radius: 0.5rem;
+            }
+            
+            .box:hover::before {
+                transform: translate(0, 0);
+            }
+            
+            .box p {
+                transition: color 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .box:hover p {
+                color: white;
+                /* No delay when hovering */
+            }
+            
+            .box:hover {
+                border-color: #3DB73D;
+                border-right: solid 1px white;
+                /* Change right border color to red */
+                /* Change border color to green on hover */
+            }
+            /* Change text color to white on hover */
+            
+            .serv-clip {
+                clip-path: ellipse(150% 100% at 50% 100%);
+                /* Elliptical shape at the top */
+            }
+            /* Flash effect */
+            
+            .form {
+                /* Adjust based on your needs */
+                border: 1px solid transparent;
+                border-image-source: linear-gradient(180deg, #006FD6 0%, #3DB73D 100%);
+                border-image-slice: 1;
+                box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.25);
+                /* Adjust the hex values based on your color palette */
+            }
+            
+            .background {
+                margin: 3rem;
+                position: absolute;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                z-index: -1;
+                transform: rotate(16deg);
+                -webkit-transform: rotate(16deg);
+                color: grey;
+                opacity: 0.5;
+                font-size: 3rem;
+                font-family: 'STAR7', sans-serif;
+                -webkit-text-stroke: 1px rgba(0, 0, 0, 0.1);
+                color: transparent;
+            }
